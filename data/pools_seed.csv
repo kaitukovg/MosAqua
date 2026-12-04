@@ -1,0 +1,4 @@
+name,url,address,metro,chain,lat,lon,data_type,venue_type
+Бассейн «Динамо» на Водном стадионе,https://vodnydynamo.ru/uslugi/bassejn-na-m-vodnyj-stadion,"Ленинградское ш., д. 39, стр. 53",Водный стадион,,,,html,pool
+"Бассейн «Атлант» (ФОК, морская вода)",https://www.mybasseyn.ru/,"ул. Талалихина, 28, стр. 2",Крестьянская застава,,,,html,pool
+"Vitasport на Щукинской (клуб, 4 бассейна)",https://vitaclub.ru/bassejn-shhukinskaya-szao/,"ул. Живописная, 21, корп. 2",Щукинская,Vitasport,,,html,fitness

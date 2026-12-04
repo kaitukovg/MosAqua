@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+flask
+pymorphy3
+pymorphy3-dicts-ru
+scikit-learn
+selenium
